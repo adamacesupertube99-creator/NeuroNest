@@ -22,20 +22,35 @@ export default function FAQ() {
     <section className="bg-[#F7F8F5] py-24 px-8">
       <div className="max-w-4xl mx-auto">
 
-        <h2 className="text-5xl font-bold text-center text-gray-900">
+        <h2 className="text-center text-5xl font-black text-[#1F2937]">
           Frequently Asked Questions
         </h2>
 
+        <p className="mx-auto mt-5 max-w-2xl text-center text-lg leading-8 text-[#4B5563]">
+          Find quick answers to some of the most common questions about our services and appointments.
+        </p>
+
         <div className="mt-16 space-y-6">
+
           {faqs.map((faq) => (
+
             <div
               key={faq.q}
-              className="rounded-3xl bg-white p-8 shadow-sm border border-gray-200"
+              className="rounded-3xl border border-[#D7E7B6] bg-white p-8 shadow-sm transition duration-300 hover:shadow-lg"
             >
-              <h3 className="text-xl font-semibold">{faq.q}</h3>
-              <p className="mt-3 text-gray-600">{faq.a}</p>
+
+              <h3 className="text-xl font-bold text-[#1F2937]">
+                {faq.q}
+              </h3>
+
+              <p className="mt-3 leading-7 text-[#4B5563]">
+                {faq.a}
+              </p>
+
             </div>
+
           ))}
+
         </div>
 
       </div>

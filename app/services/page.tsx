@@ -33,33 +33,36 @@ export default function ServicesPage() {
     <>
       <Navbar />
 
-      <main className="pt-32 min-h-screen bg-[#F7F8F5]">
+      <main className="pt-40 min-h-screen bg-[#F7F8F5]">
         <div className="max-w-7xl mx-auto px-8 py-20">
 
-          <h1 className="text-6xl font-bold">
+          <h1 className="text-6xl font-black text-[#1F2937]">
             Our Services
           </h1>
 
-          <p className="mt-6 text-xl text-gray-600">
+          <p className="mt-6 max-w-2xl text-xl leading-8 text-[#4B5563]">
             Evidence-based care designed around your unique needs.
           </p>
 
-          <div className="mt-16 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
 
             {services.map((service) => (
               <div
                 key={service.title}
-                className="bg-white rounded-3xl p-8 shadow hover:shadow-xl transition"
+                className="rounded-3xl border border-[#D7E7B6] bg-white p-8 shadow transition duration-300 hover:-translate-y-2 hover:shadow-xl"
               >
-                <div className="text-5xl">🧠</div>
+                <div className="text-5xl">
+                  🧠
+                </div>
 
-                <h2 className="mt-6 text-2xl font-bold">
+                <h2 className="mt-6 text-2xl font-bold text-[#1F2937]">
                   {service.title}
                 </h2>
 
-                <p className="mt-4 text-gray-600 leading-7">
+                <p className="mt-4 leading-7 text-[#4B5563]">
                   {service.desc}
                 </p>
+
               </div>
             ))}
 

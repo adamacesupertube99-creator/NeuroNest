@@ -35,33 +35,43 @@ export default function Services() {
   return (
     <section className="bg-white py-24 px-8">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-5xl font-bold text-center text-gray-900">
+
+        <h2 className="text-center text-5xl font-black text-[#1F2937]">
           Our Services
         </h2>
 
-        <p className="mt-5 text-center text-gray-600 max-w-2xl mx-auto">
+        <p className="mx-auto mt-5 max-w-2xl text-center text-lg leading-8 text-[#4B5563]">
           Compassionate, evidence-based psychological care for every stage of
           life.
         </p>
 
         <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
           {services.map((service) => (
+
             <div
               key={service.title}
-              className="rounded-3xl border border-gray-200 bg-[#F7F8F5] p-8 transition duration-300 hover:-translate-y-2 hover:shadow-xl"
+              className="rounded-3xl border border-[#D7E7B6] bg-[#F7F8F5] p-8 transition duration-300 hover:-translate-y-2 hover:shadow-xl"
             >
-              <div className="text-5xl">{service.icon}</div>
 
-              <h3 className="mt-6 text-2xl font-semibold">
+              <div className="text-5xl">
+                {service.icon}
+              </div>
+
+              <h3 className="mt-6 text-2xl font-bold text-[#1F2937]">
                 {service.title}
               </h3>
 
-              <p className="mt-4 text-gray-600 leading-7">
+              <p className="mt-4 leading-7 text-[#4B5563]">
                 {service.desc}
               </p>
+
             </div>
+
           ))}
+
         </div>
+
       </div>
     </section>
   );
