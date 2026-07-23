@@ -1,144 +1,164 @@
+"use client";
+
 import Link from "next/link";
+import { motion } from "framer-motion";
+import { Globe, MapPin, Shield } from "lucide-react";
 
 export default function Hero() {
   return (
-<section className="relative overflow-hidden bg-[#F8F9F5] pt-24">
-  
-      {/* Soft Background */}
-      <div className="absolute -top-40 -left-40 h-[520px] w-[520px] rounded-full bg-[#DDECC2] blur-[160px] opacity-60" />
-      <div className="absolute right-0 top-32 h-[420px] w-[420px] rounded-full bg-[#EEF7E3] blur-[150px] opacity-80" />
+    <section className="relative min-h-screen overflow-hidden">
 
-      <div className="relative z-10 mx-auto grid min-h-screen max-w-7xl items-center gap-20 px-8 lg:grid-cols-2">
+      {/* Background Image */}
+      <div
+        className="absolute inset-0 bg-cover bg-center"
+        style={{
+          backgroundImage: "url('/Hero.jpg')",
+        }}
+      />
 
-        {/* LEFT */}
+      {/* Dark Overlay */}
+      <div className="absolute inset-0 bg-black/35" />
 
-        <div>
+      {/* Green Gradient */}
+      <div className="absolute inset-0 bg-gradient-to-r from-[#2F4F16]/40 via-[#2F4F16]/15 to-transparent" />
 
-          <span className="inline-flex items-center rounded-full border border-[#D7E7B6] bg-white px-5 py-2 text-sm font-semibold text-[#628B24] shadow-sm">
-            Psychological Wellness Centre
-          </span>
+      <div className="relative z-10 mx-auto flex min-h-screen max-w-7xl items-center px-5 py-28 sm:px-8 lg:px-10">
 
-          <h1 className="mt-8 text-6xl font-black leading-[1.05] tracking-tight text-[#1F2937] md:text-7xl">
-            Helping you
+        <motion.div
+          initial={{ opacity: 0, y: 35 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{
+            duration: 0.8,
+            ease: "easeOut",
+          }}
+          className="max-w-3xl rounded-[34px] border border-white/20 bg-white/12 p-7 shadow-2xl backdrop-blur-xl sm:p-10 lg:p-14"
+        >
+
+          <motion.h1
+            initial={{ opacity: 0, y: 25 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{
+              delay: 0.15,
+              duration: 0.7,
+              ease: "easeOut",
+            }}
+            className="text-4xl font-extrabold leading-tight tracking-[-0.03em] text-white sm:text-5xl lg:text-7xl"
+          >
+            Trusted Mental
             <br />
+            Wellness Centre
+          </motion.h1>
 
-            <span className="text-[#74A12E]">
-              heal,
-            </span>{" "}
-            grow,
-            <br />
-            and thrive.
-          </h1>
+          <motion.h2
+            initial={{ opacity: 0, y: 25 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{
+              delay: 0.3,
+              duration: 0.7,
+              ease: "easeOut",
+            }}
+            className="mt-5 text-xl font-semibold text-[#DDECC2] sm:text-2xl lg:text-3xl"
+          >
+            Greater Noida • Online Consultations Worldwide
+          </motion.h2>
 
-          <p className="mt-8 max-w-xl text-xl leading-9 text-[#55606A]">
-            Compassionate, evidence-based psychological care for
-            individuals, couples, children and families.
-          </p>
+          <motion.p
+            initial={{ opacity: 0, y: 25 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{
+              delay: 0.45,
+              duration: 0.7,
+              ease: "easeOut",
+            }}
+            className="mt-8 max-w-2xl text-base leading-8 text-white/90 sm:text-lg"
+          >
+            NeuroNest provides evidence-based psychological care for
+            individuals, couples, children and families. Whether you're
+            visiting us in Greater Noida or connecting online from anywhere
+            in the world, compassionate professional support is always
+            within reach.
+          </motion.p>
 
-          <div className="mt-10 flex flex-wrap gap-4">
+          <motion.div
+            initial={{ opacity: 0, y: 25 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{
+              delay: 0.6,
+              duration: 0.7,
+              ease: "easeOut",
+            }}
+            className="mt-10 flex flex-col gap-4 sm:flex-row"
+          >
 
             <Link
               href="/book-session"
-              className="rounded-full bg-[#74A12E] px-8 py-4 font-semibold text-white transition hover:-translate-y-0.5 hover:bg-[#628B24]"
+              className="rounded-full bg-[#74A12E] px-8 py-4 text-center font-semibold text-white transition hover:bg-[#628B24]"
             >
               Book a Session
             </Link>
 
             <Link
               href="/specialists"
-              className="rounded-full border border-[#D7E7B6] bg-white px-8 py-4 font-semibold text-[#2F4F16] transition hover:bg-[#EEF7E3]"
+              className="rounded-full border border-white/30 bg-white/10 px-8 py-4 text-center font-semibold text-white backdrop-blur transition hover:bg-white/20"
             >
-              Meet Our Team
+              Meet Our Specialists
             </Link>
 
-          </div>
+          </motion.div>
+                    <motion.div
+            initial={{ opacity: 0, y: 25 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{
+              delay: 0.75,
+              duration: 0.7,
+              ease: "easeOut",
+            }}
+            className="mt-12 flex flex-wrap gap-4 rounded-2xl border border-white/15 bg-white/10 p-5 backdrop-blur-xl"
+          >
 
-          <div className="mt-12 flex flex-wrap gap-3">
-
-            <div className="rounded-full border border-[#D7E7B6] bg-white px-5 py-3 text-sm font-semibold text-[#2F4F16] shadow-sm">
-              Anxiety
-            </div>
-
-            <div className="rounded-full border border-[#D7E7B6] bg-white px-5 py-3 text-sm font-semibold text-[#2F4F16] shadow-sm">
-              Depression
-            </div>
-
-            <div className="rounded-full border border-[#D7E7B6] bg-white px-5 py-3 text-sm font-semibold text-[#2F4F16] shadow-sm">
-              Relationships
-            </div>
-
-            <div className="rounded-full border border-[#D7E7B6] bg-white px-5 py-3 text-sm font-semibold text-[#2F4F16] shadow-sm">
-              Child Therapy
-            </div>
-
-            <div className="rounded-full border border-[#D7E7B6] bg-white px-5 py-3 text-sm font-semibold text-[#2F4F16] shadow-sm">
-              Assessments
-            </div>
-
-          </div>
-
-        </div>
-
-        {/* RIGHT */}
-
-        <div className="flex justify-center">
-
-          <div className="relative">
-
-            <div className="h-[620px] w-[470px] overflow-hidden rounded-[42px] border border-[#D7E7B6] bg-white shadow-[0_35px_80px_rgba(0,0,0,0.12)]">
-
-              {/* REPLACE THIS EMOJI WITH SARAH'S PHOTO */}
-              <div className="flex h-full items-center justify-center bg-gradient-to-br from-[#EEF7E3] to-[#DCECC5]">
-
-                <div className="text-center">
-
-                  <div className="text-[140px]">
-                    🧠
-                  </div>
-
-                  <h2 className="mt-6 text-3xl font-black text-[#1F2937]">
-                    NeuroNest
-                  </h2>
-
-                  <p className="mt-2 text-[#5E8126]">
-                    Professional Psychological Care
-                  </p>
-
-                </div>
-
+            <div className="flex items-center gap-3">
+              <MapPin className="h-5 w-5 text-[#9ED84E]" />
+              <div>
+                <p className="text-sm font-semibold text-white">
+                  Greater Noida
+                </p>
+                <p className="text-xs text-white/70">
+                  In-person consultations
+                </p>
               </div>
-
             </div>
 
-            {/* Floating Cards */}
+            <div className="hidden h-10 w-px bg-white/20 sm:block" />
 
-            <div className="absolute -left-10 top-16 rounded-2xl border border-[#D7E7B6] bg-white px-6 py-4 shadow-xl">
-
-              <div className="text-sm font-semibold text-[#74A12E]">
-                ✓ Evidence-Based
+            <div className="flex items-center gap-3">
+              <Globe className="h-5 w-5 text-[#9ED84E]" />
+              <div>
+                <p className="text-sm font-semibold text-white">
+                  Worldwide
+                </p>
+                <p className="text-xs text-white/70">
+                  Online therapy available
+                </p>
               </div>
-
             </div>
 
-            <div className="absolute -right-8 bottom-24 rounded-2xl border border-[#D7E7B6] bg-white px-6 py-4 shadow-xl">
+            <div className="hidden h-10 w-px bg-white/20 sm:block" />
 
-              <div className="text-sm font-semibold text-[#74A12E]">
-                🔒 Confidential Care
+            <div className="flex items-center gap-3">
+              <Shield className="h-5 w-5 text-[#9ED84E]" />
+              <div>
+                <p className="text-sm font-semibold text-white">
+                  Confidential
+                </p>
+                <p className="text-xs text-white/70">
+                  Safe & client-centred care
+                </p>
               </div>
-
             </div>
 
-            <div className="absolute left-12 bottom-10 rounded-2xl border border-[#D7E7B6] bg-white px-6 py-4 shadow-xl">
+          </motion.div>
 
-              <div className="text-sm font-semibold text-[#74A12E]">
-                ❤️ Client-Centred Therapy
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
+        </motion.div>
 
       </div>
 
